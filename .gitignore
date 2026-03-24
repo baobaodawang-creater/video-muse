@@ -1,0 +1,10 @@
+# Sensitive runtime secrets
+**/auth-profiles.json
+**/*token*
+**/*api*key*
+**/.env
+
+# Runtime/session state
+**/sessions/
+**/*.jsonl
+**/workspace-state.json
